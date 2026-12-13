@@ -14,11 +14,16 @@ project's private working repository, which the course staff can access; `MANIFE
 - `forecasts/agentic_forecasts.csv` and `agentic_county_forecasts.csv`: 426 forecasts by Opus 5.5 with a neutral cue,
   one per measure in three conditions where the model could write and run Python (no data; curated data; curated data
   plus web).
-- **Not yet here: the models' text** (each forecast's key considerations and, for agentic forecasts, the model's
-  description of its methodology). In the web conditions it may quote news articles, which can't be checked before the
-  election without reading forecast content. The full files with the text are in the private repository
-  (`forecast_text/`), and their SHA-256 hashes are in `MANIFEST.sha256`; the author checks the text for copied news
-  content and publishes it after Nov 3, 2026.
+- **Not here: the models' text** (each forecast's key considerations and, for agentic forecasts, the model's
+  description of its methodology). In the web conditions it may quote news articles. The full files with the text stay
+  in the private repository (`forecast_text/`), which the course staff can access; their SHA-256 hashes are in
+  `MANIFEST.sha256`.
+- `sources/` (added Dec 12, 2026): the data sources for every input: the 2026 results by state, the county data, the
+  measures and their official ballot titles, the poll rules and every poll considered, and the classification of
+  measures with its evidence. Start with `sources/SOURCES.md`. These files are not covered by `MANIFEST.sha256`.
+- `preregistration/preregistration.md` (added Dec 12, 2026): the preregistration with all amendments and deviation
+  notes, as of its last change on Dec 10, 2026. A note at the top explains how its timing is documented and where the
+  files it refers to are. Not covered by `MANIFEST.sha256`.
 - `baseline_b2/`: the B2 baseline forecasts, a mechanical rule fixed before the election.
 - `MANIFEST.sha256`: the SHA-256 of every file here, of the full files with the text, and of each private forecast log
   the values were extracted from,
@@ -38,9 +43,9 @@ The forecasts were made at these times (start of the first and last counted call
 - Tier 2: 2026-10-24 07:05 to 2026-10-25 12:43
 - agentic: 2026-10-26 20:48 to 2026-10-27 03:57
 
-This repository was built on Nov 1, 2026. The author emails its manifest
-(`MANIFEST.sha256`) to the course TA before Nov 3, 2026, as the record of when it existed. After the election it will add the official results, the poll benchmark, the market
-comparisons (aggregates only) and the analysis output.
+This repository was built on Nov 1, 2026. The author emails its manifest (`MANIFEST.sha256`) to the course TA before
+Nov 3, 2026, as the record of when it existed. The `sources/` folder was added on Dec 12, 2026. The analysis code and
+output stay in the private repository (course-staff access); the market price file is available on request.
 
 ## Use of AI
 
