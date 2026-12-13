@@ -4,6 +4,8 @@
 
 Jessica Persano. Final project for POLISCI 158: AI & Politics, Stanford University, Fall 2026.
 
+**Read the [final paper (PDF)](report/JPersano_PS158_FinalPaper.pdf) and the [slides (PDF)](report/JPersano_PS158_FinalPresentation.pdf).**
+
 ## The project
 
 AI-generated "synthetic polls" have been found to exaggerate partisan divides, making views held by many Democrats or
@@ -55,6 +57,7 @@ but had no preregistered hypothesis.
 
 ## What is in this repository
 
+- `report/`: the final paper and the presentation slides (December 2026).
 - `forecasts/registered_forecasts.csv`: the 12,780 forecasts (original sample 2,880; Tier 1 3,870; Tier 2 6,030), one
   row per forecast: identifiers (model, information condition, cue, repeat) and the statewide Yes share.
 - `forecasts/registered_county_forecasts.csv`: the county (or county-equivalent) Yes shares for each forecast.
